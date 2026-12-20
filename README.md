@@ -15,22 +15,11 @@
 
 ## 💫 About me
 
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <ul>
-        <li>🎓 Graduate student at <b>Northeastern University</b>, Boston</li>
-        <li>🤖 I build <b>LLM agents and RAG systems</b>, and I write evals and benchmarks to show whether a change actually helped</li>
-        <li>🛠️ I also build <b>data pipelines and dashboards</b> with dbt, Databricks, PostgreSQL, AWS and Power BI</li>
-        <li>🔭 Working on: <a href="https://github.com/pjraghuram/SQL-Agent">Taskbot</a>, an MCP-based agent with human approval, comparing LLMs on its eval suite</li>
-        <li>💬 Ask me about: agent guardrails, hybrid retrieval, and turning messy data into answers</li>
-      </ul>
-    </td>
-    <td width="35%" align="center">
-      <img src="https://github.com/pjraghuram.png" alt="Jaya Raghu Ram Penugonda" width="200" />
-    </td>
-  </tr>
-</table>
+- 🎓 Graduate student at **Northeastern University**, Boston
+- 🤖 I build **LLM agents and RAG systems**, and I write evals and benchmarks to show whether a change actually helped
+- 🛠️ I also build **data pipelines and dashboards** with dbt, PostgreSQL, AWS and Power BI
+- 🔭 Working on: [Taskbot](https://github.com/pjraghuram/SQL-Agent), an MCP-based agent with human approval, comparing LLMs on its eval suite
+- 💬 Ask me about: agent guardrails, hybrid retrieval, and turning messy data into answers
 
 ## 🚀 Featured projects
 
